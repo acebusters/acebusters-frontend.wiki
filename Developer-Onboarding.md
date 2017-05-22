@@ -71,6 +71,8 @@ But how are all of the react components included into a single html file? That's
 
 When the app is deployed on a server, browsers will load this html file. The javascript files that webpack has included will be executed by the browser, thereby booting up the react app!
 
+![application workflop](img/workflow.png)
+
 ### `app/app.js`:
 
 When you run `npm start`, a server will be launched in your terminal for development. You can then open [http://localhost:3000](http://localhost:3000) to access the server and see the app.
@@ -90,8 +92,6 @@ Webpack requires an entry point to your application. Think of it as a door to yo
  * `<LanguageProvider />` provides language translation support.
  * `<Router />` will have information for application routes.
 
-<img src="img/workflow.png" alt="app workflow" align="center" />
-
 ### Redux
 
 The Redux `store` is the heart of your application. Check out [`store.js`](https://github.com/acebusters/ab-web/blob/develop/app/store.js) to see how we have configured the store.
@@ -102,7 +102,7 @@ The store is created with the `createStore()` factory, which accepts three param
 2. **Initial state:** The initial state of the app as determined by the reducers.
 3. **Middleware/enhancers:** Middlewares are third party libraries which intercept each redux action dispatched to the redux store and then... do stuff.
 
-In our application we are using two such middleware.
+In our application we are using two middleware.
 
 1. **Router middleware:** Keeps routes in sync with the redux `store`.
 2. **Redux saga:** Is used for managing _side-effects_ such as dispatching actions asynchronously or accessing browser data.
