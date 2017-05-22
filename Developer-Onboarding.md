@@ -1,4 +1,4 @@
-# Developer Onboarding
+# Local Development Environment
 
 The [`README.md`](https://github.com/acebusters/ab-web/blob/develop/README.md) gives you adequate information on how to clone project files, install dependencies and launch the app.
 
