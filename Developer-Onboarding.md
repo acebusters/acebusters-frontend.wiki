@@ -29,9 +29,7 @@ Here's a curated list of packages that are used by the project. However, the bes
 
 ## Project Structure
 
-The particular structure of the project has been forked from [react-boilerplate](https://github.com/react-boilerplate). Their design decisions are drawn from mature production-tested project and can be followed here: [evolving discussion](https://github.com/react-boilerplate/react-boilerplate/issues/27).
-
-The gist is:
+The particular structure of the project has been forked from [react-boilerplate](https://www.reactboilerplate.com/). The gist is:
 
 - You will write your code in the `app` folder. This is the folder you will spend most, if not all, of your time in.
 - Configuration, generators and templates are in the `internals` folder.
