@@ -1,8 +1,8 @@
 
 
-state:
+## State
 
-the usual gamestate looks something like this:
+The state of the frontend is managed using redux. The usual game-state looks something like this:
 
 ```
 {
@@ -21,4 +21,14 @@ the usual gamestate looks something like this:
 }
 ````
 hand state diagram: https://docs.google.com/drawings/d/12J9BZ-kj5308wgF52fiwHGrDeJr51STAwkktTnFLNrE
+
 example:  https://github.com/acebusters/oracle-cashgame/blob/master/index.test.js#L369-L385
+
+### Receipts
+
+Receipts are binary data, which the blockchain understands (like bitcoin transactions). Different examples for receipts can be found here: https://github.com/acebusters/poker-helper/blob/develop/lib/receipt.spec.js
+
+The poker-helper receipt lib can also be used for parsing receipts.
+
+Lineup `last: ` receipts are a bit different, they can be parsed using https://www.base64decode.org/ (paste in data between first and second `.`)
+
