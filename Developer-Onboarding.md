@@ -61,25 +61,17 @@ As the name suggests, this folder contains development server configuration.
 
 ## Basic Building Blocks
 
-You can launch the example app by running `npm start`. To fully understand its inner workings, you'll have to understand multiple technologies and how they interact.
+When you run `npm start`, a server will be launched in your terminal for development. You can then open [http://localhost:3000](http://localhost:3000) to access the server and see the app. The general workflow of the app is like this:
+
+![application workflow](img/workflow.png)
 
 ### How does the application boot up?
 
-The app starts with the [`app/index.html`](https://github.com/react-boilerplate/react-boilerplate/blob/master/app/index.html) file. React will render your application into the `div#app` .
-
-But how are all of the react components included into a single html file? That's where webpack comes into the picture. Webpack will literally pack the application into small javascript files. These files will be injected into the `index.html` as `<script>` tags.
-
-When the app is deployed on a server, browsers will load this html file. The javascript files that webpack has included will be executed by the browser, thereby booting up the react app!
-
-![application workflop](img/workflow.png)
+The app starts with the [`app/index.html`](https://github.com/react-boilerplate/react-boilerplate/blob/master/app/index.html) file. React will render the app into the `div#app` .
 
 ### `app/app.js`:
 
-When you run `npm start`, a server will be launched in your terminal for development. You can then open [http://localhost:3000](http://localhost:3000) to access the server and see the app.
-
-Webpack requires an entry point to your application. Think of it as a door to your source code. [`app/app.js`](https://github.com/acebusters/ab-web/blob/develop/app/app.js) is that entry point. Webpack will access the entire app from this file, transpile the application into ES5 and create small chunks of transpiled code. Only the required chunks will be loaded in the browser so that you don't have to worry about the size.
-
-`app/app.js` contains all the global setup to make sure the app runs smoothly. Let's break its contents down:
+[`app/app.js`](https://github.com/acebusters/ab-web/blob/develop/app/app.js) is that entry point to the app. Webpack will access the entire app from this file, transpile the application into ES5 and create small chunks of transpiled code to be loaded by the browser. Let's break `app/app.js` down to contents:
 
 - `babel-polyfill` is imported. This enables cool stuff like generator functions, `Promise`s, etc.
 - A redux `store` is instantiated.
@@ -102,7 +94,7 @@ The store is created with the `createStore()` factory, which accepts three param
 2. **Initial state:** The initial state of the app as determined by the reducers.
 3. **Middleware/enhancers:** Middlewares are third party libraries which intercept each redux action dispatched to the redux store and then... do stuff.
 
-In our application we are using two middleware.
+In our application we are using two middleware:
 
 1. **Router middleware:** Keeps routes in sync with the redux `store`.
 2. **Redux saga:** Is used for managing _side-effects_ such as dispatching actions asynchronously or accessing browser data.
@@ -122,7 +114,7 @@ The mental model is that a saga is like a separate thread in your application th
 
 ## Table State
 
-The state of the frontend is managed using redux. The usual game-state looks something like this:
+The table component runs the game and manages the most complex state object, the game-state. The usual game-state looks something like this:
 
 ```
 {
@@ -142,7 +134,7 @@ The state of the frontend is managed using redux. The usual game-state looks som
 ````
 hand state diagram: https://docs.google.com/drawings/d/12J9BZ-kj5308wgF52fiwHGrDeJr51STAwkktTnFLNrE
 
-example:  https://github.com/acebusters/oracle-cashgame/blob/master/index.test.js#L369-L385
+example state used in backend unit tests:  https://github.com/acebusters/oracle-cashgame/blob/master/index.test.js#L369-L385
 
 ### Receipts
 
@@ -165,3 +157,5 @@ The web-app communicates with 5 different APIs on the backend:
 
 
 ![infrastructure diagram](img/ab-backend.png)
+
+... to be continued
