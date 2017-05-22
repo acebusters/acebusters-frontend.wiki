@@ -49,8 +49,6 @@ The source code cannot be executed as-is in the web browser. It needs to pass th
 
 - `internals/webpack`: We use EcmaScript 7 to write the source code of your app. webpack takes care of making it compatible with a majority of browsers.
 
-> ([ECMAScript](http://stackoverflow.com/a/33748400/5241520) is the standard for JavaScript. Most people are still using browsers which understand ECMAScript 5. So your code must be [transpiled](https://scotch.io/tutorials/javascript-transpilers-what-they-are-why-we-need-them) into browser-understandable code. To apply the transpiler to your source code, you will use webpack. Feeling the jitters already? [Don't worry](https://hackernoon.com/how-it-feels-to-learn-javascript-in-2016-d3a717dd577f#.d2uasw2n6). Take a tea-break and then read on)
-
 - `internals/generators`: This folder has the code to scaffold out new components, containers and routes. Read [more about scaffolding](https://github.com/react-boilerplate/react-boilerplate/tree/master/docs/general#quick-scaffolding) in the docs.
 
 - `internals/mocks`: This folder contains mocks which Jest uses when testing your app, e.g. for images.
@@ -79,7 +77,7 @@ When you run `npm start`, a server will be launched in your terminal for develop
 
 Webpack requires an entry point to your application. Think of it as a door to your source code. [`app/app.js`](https://github.com/acebusters/ab-web/blob/develop/app/app.js) is that entry point. Webpack will access the entire app from this file, transpile the application into ES5 and create small chunks of transpiled code. Only the required chunks will be loaded in the browser so that you don't have to worry about the size.
 
-`app/app.js` is one of the biggest files of the boilerplate. It contains all the global setup to make sure the app runs smoothly. Let's break its contents down:
+`app/app.js` contains all the global setup to make sure the app runs smoothly. Let's break its contents down:
 
 - `babel-polyfill` is imported. This enables cool stuff like generator functions, `Promise`s, etc.
 - A redux `store` is instantiated.
@@ -92,6 +90,7 @@ Webpack requires an entry point to your application. Think of it as a door to yo
  * `<LanguageProvider />` provides language translation support.
  * `<Router />` will have information for application routes.
 
+<img src="img/workflow.png" alt="app workflow" align="center" />
 
 ### Redux
 
