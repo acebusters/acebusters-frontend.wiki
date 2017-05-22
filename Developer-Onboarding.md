@@ -32,3 +32,7 @@ The poker-helper receipt lib can also be used for parsing receipts.
 
 Lineup `last: ` receipts are a bit different, they can be parsed using https://www.base64decode.org/ (paste in data between first and second `.`)
 
+
+## Backend
+
+![infrastructure diagram](img/ab-backend.png)
