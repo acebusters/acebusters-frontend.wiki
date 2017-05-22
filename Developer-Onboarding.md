@@ -112,7 +112,7 @@ The mental model is that a saga is like a separate thread in your application th
 
 ## Table State
 
-The table component runs the game and manages the most complex state object, the game-state. The usual game-state looks something like this:
+The [table container](https://github.com/acebusters/ab-web/tree/develop/app/containers/Table) runs the game and manages the most complex state object, the game-state. The usual game-state looks something like this:
 
 ```
 {
