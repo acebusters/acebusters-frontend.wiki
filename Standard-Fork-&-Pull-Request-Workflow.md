@@ -1,4 +1,4 @@
-We follow the standard open source flow. Unfortunately, it's quite easy to make mistakes or not know what you should do when you're initially learning the process. 
+At Acebusters we follow the standard open source flow. Unfortunately, it's quite easy to make mistakes or not know what you should do when you're initially learning the process. 
 
 ## Creating a Fork
 
