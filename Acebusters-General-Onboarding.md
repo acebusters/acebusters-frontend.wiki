@@ -1,0 +1,1 @@
+Basic income - [https://github.com/acebusters/AIPs/pull/2/files](https://github.com/acebusters/AIPs/pull/2/files)
