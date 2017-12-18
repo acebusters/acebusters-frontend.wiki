@@ -12,3 +12,7 @@ We have three environments:
 * Sandbox (mostly used by developers and QAs to develop and test new stories) - [http://sandbox.acebusters.com/lobby](http://sandbox.acebusters.com/lobby)
 * Staging (production copy but runs on Rinkeby test net instead of Main ethereum network) - [https://staging.acebusters.com/lobby](https://staging.acebusters.com/lobby)
 * Production (our production platform used by our customers) - [https://dapp.acebusters.com/lobby](https://dapp.acebusters.com/lobby)
+
+Social network:
+* Twitter - [https://twitter.com/ace_busters](https://twitter.com/ace_busters)
+* Facebook - [https://www.facebook.com/acebusters.poker](https://www.facebook.com/acebusters.poker)
