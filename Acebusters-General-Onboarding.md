@@ -9,6 +9,6 @@ DogFooding - [https://github.com/acebusters/ab-web/wiki/Acebusters-DogFooding-pr
 Intercom - [https://app.intercom.io/](https://app.intercom.io/)
 
 We have three environments:
-Sandbox (mostly used by developers and QAs to develop and test new stories) - [http://sandbox.acebusters.com/lobby](http://sandbox.acebusters.com/lobby)
-Staging (production copy but runs on Rinkeby test net instead of Main ethereum network) - [https://staging.acebusters.com/lobby](https://staging.acebusters.com/lobby)
-Production (our production platform used by our customers) - [https://dapp.acebusters.com/lobby](https://dapp.acebusters.com/lobby)
+* Sandbox (mostly used by developers and QAs to develop and test new stories) - [http://sandbox.acebusters.com/lobby](http://sandbox.acebusters.com/lobby)
+* Staging (production copy but runs on Rinkeby test net instead of Main ethereum network) - [https://staging.acebusters.com/lobby](https://staging.acebusters.com/lobby)
+* Production (our production platform used by our customers) - [https://dapp.acebusters.com/lobby](https://dapp.acebusters.com/lobby)
