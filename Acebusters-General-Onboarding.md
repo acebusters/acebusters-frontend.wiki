@@ -1,4 +1,6 @@
-Basic income - [https://github.com/acebusters/AIPs/pull/2/files](https://github.com/acebusters/AIPs/pull/2/files)
+# **Salary**
+
+There is no straight forward salary on Acebusters. We have developed a better system to reward active participants of our community and we call it - **Basic income** - [https://github.com/acebusters/AIPs/pull/2/files](https://github.com/acebusters/AIPs/pull/2/files)
 
 GitHub - [https://github.com/acebusters](https://github.com/acebusters)
 
