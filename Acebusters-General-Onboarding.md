@@ -4,6 +4,8 @@ There is no straight forward salary on Acebusters. We have developed a better sy
 
 To claim weekly basic income you should fill up this form - [https://docs.google.com/forms/d/e/1FAIpQLScPyotEu_tvSH5DY3tD6Q130OixWRDrStrX_YoKG4viDApE9w/viewform](https://docs.google.com/forms/d/e/1FAIpQLScPyotEu_tvSH5DY3tD6Q130OixWRDrStrX_YoKG4viDApE9w/viewform)
 
+All claims are being reviewed by our escrow-council and they are being executed through our Multi-Signature Wallet - [http://multisig.acebusters.com/#/wallet/0xc5cdcd5470aef35fc33bddff3f8ecec027f95b1d](http://multisig.acebusters.com/#/wallet/0xc5cdcd5470aef35fc33bddff3f8ecec027f95b1d)
+
 # Acebsuters Social
 For our internal team communication we are using Slack - [https://acebusters.slack.com](https://acebusters.slack.com)
 
@@ -29,3 +31,5 @@ Acebusters Landing page - [https://www.acebusters.com/](https://www.acebusters.c
 Our knowledge base - [http://help.acebusters.com/](http://help.acebusters.com/)
 
 DogFooding - [https://github.com/acebusters/ab-web/wiki/Acebusters-DogFooding-program](https://github.com/acebusters/ab-web/wiki/Acebusters-DogFooding-program)
+
+QA process on Acebusters - [https://github.com/acebusters/ab-web/wiki/QA-process-on-Acebusters](https://github.com/acebusters/ab-web/wiki/QA-process-on-Acebusters)
