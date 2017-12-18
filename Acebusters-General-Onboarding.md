@@ -22,5 +22,9 @@ We have three environments:
 * Staging (production copy but runs on Rinkeby test net instead of Main ethereum network) - [https://staging.acebusters.com/lobby](https://staging.acebusters.com/lobby)
 * Production (our production platform used by our customers) - [https://dapp.acebusters.com/lobby](https://dapp.acebusters.com/lobby)
 
-# Usefull links
+# Useful links
+Acebusters Landing page - [https://www.acebusters.com/](https://www.acebusters.com/)
+
+Our knowledge base - [http://help.acebusters.com/](http://help.acebusters.com/)
+
 DogFooding - [https://github.com/acebusters/ab-web/wiki/Acebusters-DogFooding-program](https://github.com/acebusters/ab-web/wiki/Acebusters-DogFooding-program)
