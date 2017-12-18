@@ -6,6 +6,7 @@ To claim weekly basic income you should fill up this form - [https://docs.google
 
 # Acebsuters Social
 For our internal team communication we are using Slack - [https://acebusters.slack.com](https://acebusters.slack.com)
+
 Discord - [https://discordapp.com/invite/7PesDTZ](https://discordapp.com/invite/7PesDTZ)
 
 Intercom - [https://app.intercom.io/](https://app.intercom.io/)
