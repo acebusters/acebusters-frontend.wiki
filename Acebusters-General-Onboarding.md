@@ -6,7 +6,7 @@ To claim weekly basic income you should fill up this form - [https://docs.google
 
 All claims are being reviewed by our escrow-council and they are being executed through our Multi-Signature Wallet - [http://multisig.acebusters.com/#/wallet/0xc5cdcd5470aef35fc33bddff3f8ecec027f95b1d](http://multisig.acebusters.com/#/wallet/0xc5cdcd5470aef35fc33bddff3f8ecec027f95b1d)
 
-# Acebsuters Social
+# Acebusters Social
 For our internal team communication we are using Slack - [https://acebusters.slack.com](https://acebusters.slack.com)
 
 Discord - [https://discordapp.com/invite/7PesDTZ](https://discordapp.com/invite/7PesDTZ)
