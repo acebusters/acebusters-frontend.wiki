@@ -33,8 +33,8 @@ The operation of smart contracts creates revenues. These revenues are collected 
 We are here to deliver a product that we believe in. Yet we consider both, market and product as unknowns. That is why we follow the Build-Measure-Learn cycle, which we call the Acebusters Loop. 
 Our goals are to:
 - find the quickest way to iterate through the Build-Measure-Learn cycle.
-- we must learn what users really want, not what they say they want or what we think they should want.
-
+- learn what users really want, not what they say they want or what we think they should want.
+- give the world the first decentralized real-time gaming platform.
 
 # Inner Loop
 
