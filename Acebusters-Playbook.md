@@ -5,7 +5,10 @@ This is our playbook. It details how we run our organization and how we collabor
 # Principles
 
 we love tacos :)
-wait for vote...
+
+![Principals](img/values.png)
+
+more principal: wait for loomio vote...
 
 # Mission
 
@@ -35,6 +38,8 @@ Our goals are to:
 - find the quickest way to iterate through the Build-Measure-Learn cycle.
 - learn what users really want, not what they say they want or what we think they should want.
 - give the world the first decentralized real-time gaming platform.
+
+![Loops](img/loops.png)
 
 # Inner Loop
 
