@@ -22,9 +22,10 @@ The central organ of Acebusters is the [Escrow Council](http://multisig.acebuste
 The operation of smart contracts creates revenues. These revenues are collected in the Escrow Council.
 
 ## Expenses
-**[Basic Income](https://github.com/acebusters/AIPs/pull/2/files)** - A salary system for active community members that rewards active participants. To claim weekly basic income you should fill up [this form](https://docs.google.com/forms/d/e/1FAIpQLScPyotEu_tvSH5DY3tD6Q130OixWRDrStrX_YoKG4viDApE9w/viewform). All claims are being reviewed by our escrow-council within 3 business days.
-**Profit Distributions** - Profits from operating games and tournaments are regularly distributed to token holders.
-**Additional Expenses** - Other expenses are to be avoided or minimized. If you think a project or campaign is beneficial to the project, think of how you can re-finance this activity through profit distributions.
+
+ - **[Basic Income](https://github.com/acebusters/AIPs/pull/2/files)** - A salary system for active community members that rewards active participants. To claim weekly basic income you should fill up [this form](https://docs.google.com/forms/d/e/1FAIpQLScPyotEu_tvSH5DY3tD6Q130OixWRDrStrX_YoKG4viDApE9w/viewform). All claims are being reviewed by our escrow-council within 3 business days.
+- **Profit Distributions** - Profits from operating games and tournaments are regularly distributed to token holders.
+- **Additional Expenses** - Other expenses are to be avoided or minimized. If you think a project or campaign is beneficial to the project, think of how you can re-finance this activity through profit distributions.
 
 # Acebusters Social
 For our internal team communication we are using Slack - [https://acebusters.slack.com](https://acebusters.slack.com)
