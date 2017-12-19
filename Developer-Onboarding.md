@@ -148,10 +148,9 @@ Lineup `last: ` receipts are a bit different, they can be parsed using https://w
 The web-app communicates with 5 different APIs on the backend:
 
 - **Web3 Javascript Dapp API:** reading information from the blockchain. Explained [here](https://github.com/ethereum/wiki/wiki/JavaScript-API)
-- **Tx-Worker API:** writing to the blockchain
 - **Pusher Websocket:** receiving updates about the game-state from the backend.
 - **Cashgame API:** sending actions to modify the game-state using receipts.
-- **Account API:** reading and writing regarding signup, login/logout.
+- **Account API:** reading and writing regarding signup, login/logout, sending transactions for fish accounts.
 
 
 ![infrastructure diagram](img/ab-backend.png)
