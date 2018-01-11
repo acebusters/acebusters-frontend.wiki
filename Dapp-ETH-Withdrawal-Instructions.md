@@ -1,7 +1,7 @@
-1. Log in to your [Acebusters Dashboard](https://dapp.acebusters.com/dashboard){:target="_blank"}.
+1. Log in to your <a href="https://dapp.acebusters.com/dashboard" target="_blank">Acebusters Dashboard</a>.
 
 
-2. Navigate to wallet tab, check that you have ETH balance > 0.
+2. Navigate to <a href="https://dapp.acebusters.com/dashboard/wallet" target="_blank">wallet tab</a>, check that you have ETH balance > 0.
 ![Wallet Tab](img/withdraw1.png)
 
 
@@ -17,4 +17,4 @@
 6. Verify that the destination of the transaction is your Account Address and gas limit is at least 38000.
 ![Transaction Details](img/withdraw2.png)
 
-Contact us on [Telegram](https://t.me/acebusters){:target="_blank"} if you have issues.
+Contact us on <a href="https://t.me/acebusters" target="_blank">Telegram</a> if you have issues.
